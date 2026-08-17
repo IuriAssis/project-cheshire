@@ -1,2 +1,13 @@
 # project-cheshire
-my personal laboratory for learning Git, GitHub and software development.
+"Every phat benings with a choice"
+My personal laboratory for learning Git, GitHub and software development.
+## Currently learning 
+* Git
+* GitHub
+* Version Control
+* Software Development
+## Future experiment
+* Python
+* Cybersecurity
+* Artificial Intelligence
+* Automation
